@@ -105,7 +105,7 @@ Beatrice offers it again the next time you open it. You can also install it your
 | **Classic Old TTS (8 Voices)** | 8 | Retro synthesised voices |
 | **Custom models** | ∞ | Import any Beatrice-compatible model as a ZIP |
 
-**Import your own:** open the model menu, choose **Upload Custom Model** and pick a ZIP that contains a `beatrice_paraphernalia_*` folder.
+**Import your own:** open the model menu, choose **Upload Custom Model** and pick a ZIP that contains a `beatrice_paraphernalia_*` folder. Train one with the [Beatrice trainer for Windows](https://github.com/JayDev-27/beatrice-trainer-windows) or [in Colab](https://github.com/JayDev-27/beatrice-colab), or grab a ready-made one from [beatrice-voice-models](https://github.com/JayDev-27/beatrice-voice-models).
 
 ## 🎛️ Controls
 
@@ -195,6 +195,9 @@ assets/sound-art         Sound artwork, made by tools/sound-art
 |:--|:--|
 | 🍎 [Beatrice for Mac](https://github.com/JayDev-27/beatrice-voicechanger-macos) | The same app for Apple Silicon Macs |
 | 🌍 [Website](https://project-beatrice.vercel.app) | Downloads, guides and voice samples |
+| 🧠 [Trainer for Windows](https://github.com/JayDev-27/beatrice-trainer-windows) · [Colab](https://github.com/JayDev-27/beatrice-colab) | Train your own voice model |
+| 📂 [Dataset Web UI](https://github.com/JayDev-27/beatrice-dataset-webui-windows) | Prepare recordings for training |
+| 🎭 [Voice models](https://github.com/JayDev-27/beatrice-voice-models) | Ready-made models to import |
 
 ## 🙏 Credits
 
