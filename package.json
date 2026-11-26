@@ -1,0 +1,152 @@
+{
+  "name": "beatrice-voice-changer",
+  "version": "2.2.1",
+  "description": "Real-time AI voice changer powered by the Beatrice DSP engine and JVS corpus speakers",
+  "main": "main.js",
+  "author": "Jatin Pandey <satiricalguru>",
+  "homepage": "https://github.com/satiricalguru/Beatrice-voicechanger-windows",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/satiricalguru/Beatrice-voicechanger-windows.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging",
+    "dist": "electron-builder --mac --publish never",
+    "dist:win": "electron-builder --win --publish never",
+    "package:win": "electron-packager . \"Beatrice Voice Changer\" --platform=win32 --arch=x64 --out=dist --overwrite --icon=icon.png"
+  },
+  "keywords": [
+    "voice-changer",
+    "beatrice",
+    "real-time",
+    "DSP",
+    "electron",
+    "ai"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3",
+    "electron-packager": "^17.1.2"
+  },
+  "build": {
+    "appId": "com.satiricalguru.beatrice-voice-changer",
+    "productName": "Beatrice Voice Changer",
+    "copyright": "Copyright © 2026 Jatin Pandey",
+    "directories": {
+      "output": "dist"
+    },
+    "asarUnpack": [
+      "beatrice_audio.py",
+      "beatrice_audio.exe",
+      "beatrice_loader.py",
+      "requirements.txt",
+      "beatrice_paraphernalia_jvs/**/*",
+      "beatrice_paraphernalia_official_1/**/*",
+      "beatrice_paraphernalia_old_tts/**/*",
+      "beatrice_2.0.0-rc.2.vst3/**/*",
+      "custom_models/**/*"
+    ],
+    "files": [
+      "main.js",
+      "renderer.js",
+      "index.html",
+      "index.css",
+      "beatrice_audio.py",
+      "beatrice_audio.exe",
+      "beatrice_loader.py",
+      "requirements.txt",
+      "icon.png",
+      "icon.icns",
+      "beatrice_paraphernalia_jvs/**/*",
+      "beatrice_paraphernalia_official_1/**/*",
+      "beatrice_paraphernalia_old_tts/**/*",
+      "beatrice_2.0.0-rc.2.vst3/**/*",
+      "custom_models/**/*",
+      "fonts/**/*",
+      "assets/sounds/**/*",
+      "assets/sound-art/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "beatrice_paraphernalia_jvs",
+        "to": "beatrice_paraphernalia_jvs",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "beatrice_paraphernalia_official_1",
+        "to": "beatrice_paraphernalia_official_1",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "beatrice_paraphernalia_old_tts",
+        "to": "beatrice_paraphernalia_old_tts",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "beatrice_2.0.0-rc.2.vst3",
+        "to": "beatrice_2.0.0-rc.2.vst3",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "mac": {
+      "category": "public.app-category.music",
+      "icon": "icon.icns",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "darkModeSupport": true,
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "zip"
+      ],
+      "icon": "icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "dmg": {
+      "title": "Beatrice Voice Changer",
+      "icon": "icon.icns",
+      "contents": [
+        {
+          "x": 150,
+          "y": 220,
+          "type": "file"
+        },
+        {
+          "x": 410,
+          "y": 220,
+          "type": "link",
+          "path": "/Applications"
+        }
+      ],
+      "window": {
+        "width": 560,
+        "height": 400
+      }
+    }
+  }
+}
