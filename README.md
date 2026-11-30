@@ -7,7 +7,8 @@
 **A free, real-time AI voice changer that runs entirely on your PC.**<br/>
 112 voices, a meme soundboard and a virtual microphone for Discord, Zoom, OBS and games. Install it, open it, talk.
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-v2.2.1-000000?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/JayDev-27/beatrice-voicechanger-windows/releases)
+[![Download for Windows](https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-windows?style=for-the-badge&logo=windows&logoColor=white&label=Download%20for%20Windows&color=000000)](https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/JayDev-27/beatrice-voicechanger-windows/total?style=for-the-badge&color=7c8cff&labelColor=000000&label=Downloads)](https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/latest)
 [![Website](https://img.shields.io/badge/Website-project--beatrice.vercel.app-7c8cff?style=for-the-badge&labelColor=000000)](https://project-beatrice.vercel.app)
 [![GitHub Stars](https://img.shields.io/github/stars/JayDev-27/beatrice-voicechanger-windows?style=for-the-badge&color=7c8cff&labelColor=000000)](https://github.com/JayDev-27/beatrice-voicechanger-windows/stargazers)
 
@@ -16,7 +17,7 @@
 ![Runs offline](https://img.shields.io/badge/runs-100%25%20offline-3dffa8?style=flat-square&labelColor=000000)
 ![License](https://img.shields.io/badge/license-MIT-a1a1aa?style=flat-square&labelColor=000000)
 
-[Download](https://github.com/JayDev-27/beatrice-voicechanger-windows/releases) · [Website](https://project-beatrice.vercel.app) · [Mac version](https://github.com/JayDev-27/beatrice-voicechanger-macos) · [Report a bug](https://github.com/JayDev-27/beatrice-voicechanger-windows/issues/new)
+[Download](https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/latest) · [Website](https://project-beatrice.vercel.app) · [Mac version](https://github.com/JayDev-27/beatrice-voicechanger-macos) · [Report a bug](https://github.com/JayDev-27/beatrice-voicechanger-windows/issues/new)
 
 <br/>
 
@@ -68,7 +69,7 @@
 
 ## 🚀 Get started
 
-1. **Download** from the [releases page](https://github.com/JayDev-27/beatrice-voicechanger-windows/releases):
+1. **Download** from the [latest release](https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/latest):
    - `Beatrice.Voice.Changer.Setup.2.2.1.exe`: the installer, with Start menu and desktop shortcuts (recommended)
    - `Beatrice.Voice.Changer-2.2.1-win.zip`: portable, unzip and run `Beatrice Voice Changer.exe`
 2. **Run it.** If Windows SmartScreen says it protected your PC, click **More info → Run anyway**. You do this once.
