@@ -4,10 +4,10 @@
   "description": "Real-time AI voice changer powered by the Beatrice DSP engine and JVS corpus speakers",
   "main": "main.js",
   "author": "Jatin Pandey <satiricalguru>",
-  "homepage": "https://github.com/satiricalguru/Beatrice-voicechanger-windows",
+  "homepage": "https://github.com/JayDev-27/beatrice-voicechanger-windows",
   "repository": {
     "type": "git",
-    "url": "https://github.com/satiricalguru/Beatrice-voicechanger-windows.git"
+    "url": "https://github.com/JayDev-27/beatrice-voicechanger-windows.git"
   },
   "scripts": {
     "start": "electron .",
